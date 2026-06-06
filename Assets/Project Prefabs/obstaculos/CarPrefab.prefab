@@ -15,7 +15,7 @@ GameObject:
   - component: {fileID: -5869262313139270397}
   m_Layer: 0
   m_Name: CarPrefab
-  m_TagString: Untagged
+  m_TagString: Obstacle
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -96,7 +96,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a27a84a3806d649738fbdc62867ec7dd, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MovingCarObstacle
-  speed: 8
+  speed: 6
 --- !u!82 &-5869262313139270397
 AudioSource:
   m_ObjectHideFlags: 0
@@ -110,7 +110,7 @@ AudioSource:
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: fb532d971af5f46a583206102cabce8d, type: 3}
   m_PlayOnAwake: 1
-  m_Volume: 1
+  m_Volume: 0.6
   m_Pitch: 1
   Loop: 1
   Mute: 0

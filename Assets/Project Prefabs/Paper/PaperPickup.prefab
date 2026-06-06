@@ -128,3 +128,5 @@ MonoBehaviour:
   visual: {fileID: 0}
   rotateSpeed: 90
   pickupTrigger: {fileID: 0}
+  pickupSound: {fileID: 8300000, guid: 56b7f54e9932e4ff8930b11fdd93d5af, type: 3}
+  pickupVolume: 0.5

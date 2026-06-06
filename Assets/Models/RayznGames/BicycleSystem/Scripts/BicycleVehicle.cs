@@ -25,6 +25,11 @@ namespace rayzngames
 		[Space(5)]
 		[Tooltip("The force applied to the rear wheel when verticalinput si provided / is 0 when braking")]
 		public float motorForce = 50f;
+
+		[Header("Auto Forward Movement")]
+		[SerializeField] private bool useConstantForwardMovement = true;
+		[SerializeField] private float constantForwardInput = 1f;
+
 		[Tooltip("The maximum braking force applied when braking input is provided")]
 		public float brakeForce = 100;
 		[Tooltip("The braking power used on the front wheel, the moment braking is enabled. (0 = no braking / 1 = brakeforce)")]
@@ -192,7 +197,8 @@ namespace rayzngames
 		
 		private void HandleEngine()
 		{
-			rearWheel.motorTorque = braking ? 0f : verticalInput * motorForce;
+			float forwardInput = useConstantForwardMovement ? constantForwardInput : verticalInput;
+			rearWheel.motorTorque = braking ? 0f : forwardInput * motorForce;
 			float force = braking ? brakeForce : 0f;
 			ApplyBraking(force);
 		}

@@ -315,8 +315,15 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cccc710303bc72348ab202bceac99f51, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PaperPickup
+  visual: {fileID: 8018097760584764265}
   rotateSpeed: 90
+  pickupTrigger: {fileID: 0}
   floatSpeed: 1.5
   floatHeight: 0.03
   pickupSound: {fileID: 0}
   pickupVolume: 1
+--- !u!4 &8018097760584764265 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1151388028547126963, guid: d60a7956f78da45a085e3d31de2a2845, type: 3}
+  m_PrefabInstance: {fileID: 6970600399614172634}
+  m_PrefabAsset: {fileID: 0}

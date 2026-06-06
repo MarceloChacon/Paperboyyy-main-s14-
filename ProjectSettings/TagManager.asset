@@ -6,6 +6,8 @@ TagManager:
   tags:
   - Paper
   - Pickup
+  - Obstacle
+  - Obstacle2
   layers:
   - Default
   - TransparentFX
